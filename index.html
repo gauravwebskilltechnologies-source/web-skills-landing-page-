@@ -15,6 +15,43 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <style>
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .hero-section img {
+            max-width: 100%;
+        }
+
+        .max-w-7xl, .max-w-4xl, .max-w-xl {
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        section {
+            overflow-x: hidden;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
+            width: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #root, .max-w-7xl {
+            overflow-x: hidden;
+        }
+
         :root {
             --bg-primary: #ffffff;
             --bg-secondary: #f8fafc;
@@ -492,8 +529,9 @@
             align-items: flex-start;
             gap: 12px;
             box-shadow: 0 12px 48px var(--shadow);
-            min-width: 300px;
+            min-width: 280px;
             max-width: 380px;
+            width: 90vw;
             transform: translateX(120%);
             transition: transform 0.4s cubic-bezier(.175, .885, .32, 1.275);
         }
