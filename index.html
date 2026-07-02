@@ -130,6 +130,8 @@
             border: none;
             outline: none;
             flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
         }
 
         .theme-toggle::after {
@@ -146,7 +148,24 @@
         }
 
         [data-theme="dark"] .theme-toggle::after {
-            left: 29px;
+            left: calc(100% - 25px);
+        }
+
+        @media (max-width: 640px) {
+            .theme-toggle {
+                width: 44px;
+                height: 24px;
+            }
+
+            .theme-toggle::after {
+                width: 18px;
+                height: 18px;
+                top: 3px;
+            }
+
+            [data-theme="dark"] .theme-toggle::after {
+                left: calc(100% - 21px);
+            }
         }
 
         .hero-section {
@@ -796,7 +815,7 @@
                 <img src="bg removed.png" alt="Web Skill Technologies Logo" class="h-9 sm:h-11 object-contain flex-shrink-0">
                 <div class="flex items-center gap-2 sm:gap-3">
                     <div id="themeIconContainer" class="flex items-center justify-center select-none w-4 h-4 sm:w-5 sm:h-5"></div>
-                    <button id="themeToggle" class="theme-toggle w-11 h-6 sm:w-[54px] sm:h-[28px]" aria-label="Toggle dark/light mode"></button>
+                    <button id="themeToggle" class="theme-toggle w-10 h-5 sm:w-[54px] sm:h-[28px] shrink-0" aria-label="Toggle dark/light mode"></button>
                     <a href="tel:+918988675343" class="flex items-center gap-1.5 sm:gap-2 font-semibold text-xs sm:text-sm whitespace-nowrap"
                         style="color:#667eea;">
                         <svg class="w-3.5 h-3.5 sm:w-5 sm:h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
